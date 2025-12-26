@@ -1,0 +1,19 @@
+{
+  "name": "apis-msgraph-api",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@azure/identity": "^4.13.0",
+    "@microsoft/kiota-authentication-azure": "^1.0.0-preview.99",
+    "@microsoft/msgraph-sdk": "^1.0.0-preview.72",
+    "@microsoft/msgraph-sdk-drives": "^1.0.0-preview.72",
+    "@microsoft/msgraph-sdk-users": "^1.0.0-preview.72"
+  }
+}
